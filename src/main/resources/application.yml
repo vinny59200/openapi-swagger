@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: dev-oracle-openapi
+
+server:
+  port: 8080
+
+springdoc:
+  api-docs:
+    version: OPENAPI_3_1
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+    display-request-duration: true
+  default-produces-media-type: application/json
+  default-consumes-media-type: application/json

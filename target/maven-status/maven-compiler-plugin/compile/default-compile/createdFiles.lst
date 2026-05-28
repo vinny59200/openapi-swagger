@@ -1,0 +1,10 @@
+com\vvauban\devoracle\api\DevOracleController$HoroscopeTemplate.class
+com\vvauban\devoracle\api\DevOracleController$DevHoroscopeResponse.class
+com\vvauban\devoracle\api\OpenApiConfig.class
+com\vvauban\devoracle\api\DevOracleController$CiSuccessRequest.class
+com\vvauban\devoracle\api\DevOracleController$CiSuccessResponse.class
+com\vvauban\devoracle\api\DevOracleController$DeveloperType.class
+com\vvauban\devoracle\api\DevOracleController$DevHoroscopeRequest.class
+com\vvauban\devoracle\DevOracleOpenApiApplication.class
+com\vvauban\devoracle\api\DevOracleController.class
+com\vvauban\devoracle\api\DevOracleController$DeveloperTypeResponse.class
